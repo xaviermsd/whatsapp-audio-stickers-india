@@ -26,7 +26,7 @@ export const FAQS = [
   ["Does the preview play only the trimmed part?",
     "Yes. Pressing Play on the preview or clicking the video plays only your selected cut between From and To, with Play, Pause and Stop controls."],
   ["Are stickers optimized for mobile data?",
-    "Yes. The builder optimizes high-resolution clips toward a crisp 480 KB budget-friendly sweet spot by default while keeping everything under WhatsApp's 1 MB limit."],
+    "Yes. Short or simple clips come out around 480 KB for fast sends on mobile data. Busier clips keep every frame so they play smoothly, and use up to WhatsApp's 1 MB limit."],
   ["How do I make a voice sticker for WhatsApp?",
     "Press Record voice in the panel, speak, then stop. We turn your voice into a sticker with a moving sound wave, or put it over a photo you choose, ready to send."],
   ["How do I pick the funny part of a clip?",

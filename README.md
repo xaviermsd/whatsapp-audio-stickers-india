@@ -68,7 +68,7 @@ with features none of them have:
 |:-:|---|---|
 | 🆕 | **Visual 1:1 crop and zoom** | Drag the lime square over vertical videos or Reels and zoom 1x to 2.5x to remove black bars. |
 | 🆕 | **Inline cut player** | Play, Pause and Stop directly under the preview, locked to your trimmed cut. |
-| 🆕 | **Budget-friendly optimizer** | Compresses high-res clips toward a crisp 480 KB sweet spot for fast mobile sends. |
+| 🆕 | **Smooth and light** | Keeps every frame for smooth playback. Simple clips stay around 480 KB for fast mobile sends, and every sticker fits WhatsApp's 1 MB limit. |
 | 🆕 | **Record voice** in the panel | Make a voice sticker in 5 seconds. No file needed. |
 | 🆕 | **Record video** with your webcam | Your own reaction sticker, with sound, straight away. |
 | 🆕 | **Voice sticker animation** | Plain audio becomes a moving sound wave on a lime card, or over your own photo. |
@@ -396,7 +396,7 @@ Yes. Pressing Play on the preview or clicking the video plays only your selected
 
 ### Are stickers optimized for mobile data?
 
-Yes. The builder optimizes high-resolution clips toward a crisp 480 KB budget-friendly sweet spot by default while keeping everything under WhatsApp's 1 MB limit.
+Yes. Short or simple clips come out around 480 KB for fast sends on mobile data. Busier clips keep every frame so they play smoothly, and use up to WhatsApp's 1 MB limit.
 
 ### How do I make a voice sticker for WhatsApp?
 
