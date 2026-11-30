@@ -12,8 +12,8 @@
   const LOWEST_QUALITY = 0.22;
 
   function fpsFor(seconds) {
-    if (seconds <= 4) return 16;
-    if (seconds <= 8) return 14;
+    if (seconds <= 4) return 20;
+    if (seconds <= 8) return 15;
     return 12;
   }
 
@@ -56,16 +56,17 @@
       }
       return avgCache.get(key);
     }
-    // First try the budget-friendly 480 KB sweet spot at crisp sizes (512..384) and high quality (0.76..0.56)
+    const fullCount = frames.length; // every frame kept
+    const fits = async (side, q, limit) => (await avg(side, q)) * fullCount + fullCount * 32 + 2048 <= limit;
+    // 1. The 480 KB sweet spot, but only with every frame kept: a smaller file is never worth a choppy sticker.
     for (const side of [512, 448, 384]) {
-      for (const every of [1, 2]) {
-        const count = Math.ceil(frames.length / every);
-        for (const q of [0.76, 0.66, 0.56]) {
-          const est = (await avg(side, q)) * count + count * 32 + 2048;
-          if (est <= SWEET_BYTES) return { side, every, quality: q };
-        }
-      }
+      for (const q of [0.76, 0.66, 0.56]) if (await fits(side, q, SWEET_BYTES)) return { side, every: 1, quality: q };
     }
+    // 2. Full frame rate up to the 1 MB limit, stepping quality (not below 0.45) and size down before dropping frames.
+    for (const side of [512, 448, 384, 320]) {
+      for (const q of [0.76, 0.66, 0.56, 0.45]) if (await fits(side, q, TARGET_BYTES)) return { side, every: 1, quality: q };
+    }
+    // 3. Last resort for very busy clips: drop frames too.
     for (const side of SIDES) {
       for (const every of [1, 2, 3]) {
         const count = Math.ceil(frames.length / every);

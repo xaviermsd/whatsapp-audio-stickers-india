@@ -90,6 +90,11 @@ with features none of them have:
 
 ## 📋 Changelog
 
+### v1.4.1 - Smooth Stickers Again (30 Nov 2026)
+
+- **Fixed choppy stickers:** v1.4.0 dropped every second frame to hit the 480 KB target, so longer clips played at about 6 fps. Stickers now always keep every frame and only use the smaller size when the clip fits it at full frame rate; otherwise they use up to WhatsApp's 1 MB limit.
+- **Smoother short clips:** Restored 20 fps for clips up to 4 seconds and 15 fps up to 8 seconds.
+
 ### v1.4.0 - Inline Video Studio, Visual Crop & Budget Optimizer (27 Nov 2026)
 
 - **Visual 1:1 square crop and pan:** Drag the Electric Lime crop box horizontally and vertically over your video or photo, resize with the corner handle or Zoom slider (`1.0x` to `2.5x`) to remove black bars on Shorts and Reels, or click **Center** and **Fit**.

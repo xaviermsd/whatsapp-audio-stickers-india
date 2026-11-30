@@ -4,8 +4,8 @@ export const SITE = "https://xaviermsd.github.io/whatsapp-audio-stickers-india/"
 export const REPO = "https://github.com/xaviermsd/whatsapp-audio-stickers-india";
 export const RELEASE = REPO + "/releases/latest";
 export const OG = SITE + "brand/social-preview.png";
-export const VERSION = "1.4.0";
-export const UPDATED = "2026-11-27";
+export const VERSION = "1.4.1";
+export const UPDATED = "2026-11-30";
 
 export const KEYWORDS = [
   "WhatsApp audio stickers", "WhatsApp stickers with sound", "sound stickers WhatsApp", "audio sticker maker",
